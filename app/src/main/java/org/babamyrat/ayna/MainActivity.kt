@@ -85,7 +85,7 @@ class MainActivity : Activity() {
         messageInput = EditText(this).apply {
             hint = "Şu ýere ýaz..."
             textSize = 16f
-            singleLine = true
+            setSingleLine(true)
             imeOptions = EditorInfo.IME_ACTION_SEND
             setTextColor(Color.WHITE)
             setHintTextColor(Color.LTGRAY)
